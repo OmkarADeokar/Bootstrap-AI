@@ -1,0 +1,185 @@
+{
+  "resources": [
+    {
+      "id": "res_001",
+      "firstName": "John",
+      "lastName": "Developer",
+      "email": "john.developer@company.com",
+      "department": "Engineering",
+      "role": "Senior Software Engineer",
+      "seniority": "Senior",
+      "skills": ["React", "Node.js", "TypeScript", "SQL"],
+      "isActive": true,
+      "startDate": "2020-01-15",
+      "costPerHour": 85,
+      "costCenter": "ENG-001",
+      "reportingManager": "res_005"
+    },
+    {
+      "id": "res_002",
+      "firstName": "Sarah",
+      "lastName": "QA",
+      "email": "sarah.qa@company.com",
+      "department": "Engineering",
+      "role": "QA Engineer",
+      "seniority": "Mid",
+      "skills": ["Test Automation", "Selenium", "Python", "API Testing"],
+      "isActive": true,
+      "startDate": "2021-06-01",
+      "costPerHour": 65,
+      "costCenter": "ENG-001",
+      "reportingManager": "res_005"
+    },
+    {
+      "id": "res_005",
+      "firstName": "Michael",
+      "lastName": "Manager",
+      "email": "michael.manager@company.com",
+      "department": "Engineering",
+      "role": "Engineering Manager",
+      "seniority": "Senior",
+      "skills": ["Leadership", "Project Management", "Mentoring"],
+      "isActive": true,
+      "startDate": "2019-03-10",
+      "costPerHour": 120,
+      "costCenter": "ENG-001",
+      "reportingManager": "res_010"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_001",
+      "name": "Enterprise Platform",
+      "description": "Next-generation enterprise platform for internal tools",
+      "status": "Active",
+      "priority": "High",
+      "startDate": "2024-01-01",
+      "endDate": "2025-06-30",
+      "budget": 500000,
+      "budgetUtilized": 245000,
+      "projectManager": "res_005",
+      "businessOwner": "res_010",
+      "department": "Engineering"
+    },
+    {
+      "id": "proj_002",
+      "name": "Mobile App Modernization",
+      "description": "Modernizing legacy mobile application",
+      "status": "Active",
+      "priority": "Medium",
+      "startDate": "2024-03-01",
+      "endDate": "2025-09-30",
+      "budget": 300000,
+      "budgetUtilized": 120000,
+      "projectManager": "res_005",
+      "businessOwner": "res_010",
+      "department": "Engineering"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "alloc_001",
+      "resourceId": "res_001",
+      "projectId": "proj_001",
+      "workCategoryId": "cat_001",
+      "allocationPercentage": 80,
+      "startDate": "2024-01-01",
+      "endDate": "2025-06-30",
+      "hoursPerWeek": 32,
+      "costPerWeek": 2720,
+      "status": "Allocated",
+      "approvalStatus": "Approved",
+      "approvedBy": "res_005",
+      "approvedDate": "2023-12-20"
+    },
+    {
+      "id": "alloc_002",
+      "resourceId": "res_002",
+      "projectId": "proj_002",
+      "workCategoryId": "cat_002",
+      "allocationPercentage": 60,
+      "startDate": "2024-03-01",
+      "endDate": "2025-09-30",
+      "hoursPerWeek": 24,
+      "costPerWeek": 1560,
+      "status": "Allocated",
+      "approvalStatus": "Approved",
+      "approvedBy": "res_005",
+      "approvedDate": "2024-02-15"
+    }
+  ],
+  "workCategories": [
+    {
+      "id": "cat_001",
+      "name": "Development",
+      "description": "Direct development work",
+      "color": "#3B82F6",
+      "isActive": true
+    },
+    {
+      "id": "cat_002",
+      "name": "Testing",
+      "description": "QA and testing activities",
+      "color": "#10B981",
+      "isActive": true
+    },
+    {
+      "id": "cat_003",
+      "name": "Documentation",
+      "description": "Technical documentation",
+      "color": "#F59E0B",
+      "isActive": true
+    },
+    {
+      "id": "cat_004",
+      "name": "Meetings",
+      "description": "Internal meetings and coordination",
+      "color": "#8B5CF6",
+      "isActive": true
+    }
+  ],
+  "teams": [
+    {
+      "id": "team_001",
+      "name": "Platform Backend",
+      "description": "Backend development team for enterprise platform",
+      "projectIds": ["proj_001"],
+      "resourceIds": ["res_001", "res_005"],
+      "teamLead": "res_005",
+      "department": "Engineering"
+    },
+    {
+      "id": "team_002",
+      "name": "QA & Testing",
+      "description": "Quality assurance team",
+      "projectIds": ["proj_001", "proj_002"],
+      "resourceIds": ["res_002"],
+      "teamLead": "res_005",
+      "department": "Engineering"
+    }
+  ],
+  "sprints": [
+    {
+      "id": "sprint_001",
+      "projectId": "proj_001",
+      "name": "Sprint 1: Foundation Setup",
+      "description": "Initial project setup and architecture",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-14",
+      "status": "Completed",
+      "goal": "Establish project infrastructure and team"
+    }
+  ],
+  "epics": [
+    {
+      "id": "epic_001",
+      "projectId": "proj_001",
+      "name": "User Authentication System",
+      "description": "Implement comprehensive user authentication",
+      "status": "In Progress",
+      "priority": "High",
+      "estimatedHours": 160,
+      "actualHours": 120
+    }
+  ]
+}
